@@ -1,0 +1,15 @@
+app:
+  title: "Scan One Page - Receipt OCR"
+  max_upload_mb: 30
+ocr:
+  languages: ["en"]
+  gpu: false
+  paragraph: false
+  min_confidence: 0.15
+image:
+  max_dimension: 2200
+  auto_crop_document: true
+  adaptive_threshold: true
+table:
+  # Heuristics for common receipt rows: description / product code / qty / price
+  min_description_length: 2
